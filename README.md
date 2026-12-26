@@ -147,12 +147,6 @@ _Os acessos foram confirmados pelo acesso manual.
 - [x] CAPTCHA em formulários de login web
 ---
 
-## 📸 Evidências
-
-Capturas de tela organizadas na pasta [`/images`](./images).
-
----
-
 ## 📚 Referências
 
 - Documentação do Medusa
